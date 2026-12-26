@@ -6,6 +6,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import { AnimatePresence, MotionConfig, motion } from 'framer-motion';
 import { Check } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 import SpatialCanvas from './components/SpatialCanvas';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
@@ -287,6 +288,9 @@ export default function App() {
             </motion.div>
           )}
         </AnimatePresence>
+
+        {/* Vercel Web Analytics */}
+        <Analytics />
       </div>
     </MotionConfig>
   );
