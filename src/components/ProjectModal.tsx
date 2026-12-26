@@ -157,9 +157,11 @@ export default function ProjectModal({
 
             {/* Scrollable Body */}
             <div className="overflow-y-auto p-5 sm:p-8">
-              <div className="aspect-[16/9] w-full overflow-hidden rounded-xl border border-[var(--hairline)] bg-[#09090b]">
-                <ProjectArtwork project={project} />
-              </div>
+              <ProjectArtwork
+                project={project}
+                mode="modal"
+                className={project.artworkVariant !== 'photo' ? 'aspect-[16/9]' : ''}
+              />
 
               {/* Title & Verified Actions (no fake/profile-root repo buttons) */}
               <div className="mt-7 flex flex-col gap-5 sm:flex-row sm:items-start sm:justify-between">

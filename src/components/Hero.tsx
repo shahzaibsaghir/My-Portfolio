@@ -209,24 +209,24 @@ export default function Hero({
               className="group relative flex h-full min-h-[300px] w-full sm:min-h-[360px] lg:min-h-[430px] flex-col overflow-hidden rounded-2xl border border-[var(--hairline-strong)] bg-[#09090b] text-left shadow-2xl cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent-cyan)]"
             >
               <motion.div
-                style={{ x: imgX, y: imgY, scale: 1.07 }}
-                className="absolute inset-0"
+                style={{ x: imgX, y: imgY, scale: 1.03 }}
+                className="absolute inset-2.5 overflow-hidden rounded-xl border border-white/15 bg-[#09090b] ring-1 ring-inset ring-white/10"
               >
                 {!imageFailed ? (
                   <img
                     src={PROFILE.heroImage}
-                    alt="RelayOS dark glass spatial architecture representing multi-agent orchestration"
+                    alt="RelayOS Executive Command Center screenshot showing 9-agent B2B revenue dashboard"
                     referrerPolicy="no-referrer"
                     onError={() => setImageFailed(true)}
-                    className="h-full w-full object-cover"
+                    className="h-full w-full object-cover object-top"
                   />
                 ) : (
                   <div className="h-full w-full bg-[radial-gradient(circle_at_30%_25%,rgba(34,211,238,0.22),transparent_55%),radial-gradient(circle_at_75%_70%,rgba(167,139,250,0.24),transparent_58%),#09090b]" />
                 )}
               </motion.div>
 
-              {/* Measured scrim */}
-              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/88 via-black/22 to-transparent" />
+              {/* Measured scrim keeping top of RelayOS screenshot crisp and unobstructed */}
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/92 via-black/30 to-transparent" />
 
               <div
                 style={{ transform: 'translateZ(26px)' }}

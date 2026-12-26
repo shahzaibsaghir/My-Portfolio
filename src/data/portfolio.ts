@@ -60,7 +60,7 @@ export const PROFILE = {
   githubUrl: 'https://github.com/shahzaibsaghir',
   githubHandle: 'github.com/shahzaibsaghir',
   availability: 'Available for Remote Roles & Freelance',
-  heroImage: '/src/assets/images/hero_command_center_1798277907651.jpg',
+  heroImage: '/assets/aistudio/Screenshot_2026-12-26_161452_c1d9b554.png',
   roles: [
     'AI-Native Builder',
     'Multi-Agent Architect',
@@ -155,7 +155,7 @@ export const PROJECTS: ProjectItem[] = [
     category: 'AI Agents & OS',
     year: '2026',
     featured: true,
-    image: '/src/assets/images/project_relay_os_1798277906137.jpg',
+    image: '/assets/aistudio/Screenshot_2026-12-26_161452_c1d9b554.png',
     artworkVariant: 'photo',
     accent: 'cyan',
     summary:
@@ -193,7 +193,7 @@ export const PROJECTS: ProjectItem[] = [
     category: 'AI Agents & OS',
     year: '2026',
     featured: true,
-    image: '/src/assets/images/project_bazaar_ai_1798277909257.jpg',
+    image: '/assets/aistudio/Screenshot_2026-12-26_164451_756dd59b.png',
     artworkVariant: 'photo',
     accent: 'violet',
     summary:
@@ -228,7 +228,7 @@ export const PROJECTS: ProjectItem[] = [
     category: 'AI Agents & OS',
     year: '2026',
     featured: true,
-    image: '/src/assets/images/project_foundry_studio_1798277910113.jpg',
+    image: '/assets/aistudio/Screenshot_2026-12-26_164335_f3a75b8a.png',
     artworkVariant: 'photo',
     accent: 'violet',
     summary:
@@ -263,7 +263,7 @@ export const PROJECTS: ProjectItem[] = [
     subtitle: 'Personal AI assistant MVP with notes, tasks & goals',
     category: 'AI Agents & OS',
     year: '2026',
-    image: '/src/assets/images/project_twinos_1798277910239.jpg',
+    image: '/assets/aistudio/Screenshot_2026-12-26_165257_77aad66f.png',
     artworkVariant: 'photo',
     accent: 'cyan',
     summary:
@@ -297,7 +297,7 @@ export const PROJECTS: ProjectItem[] = [
     subtitle: 'Product showcase storefront with cart & checkout flow',
     category: 'E-Commerce',
     year: '2025',
-    image: '/src/assets/images/project_auravault_1798277906691.jpg',
+    image: '/assets/aistudio/Screenshot_2026-12-26_164810_9e385a5a.png',
     artworkVariant: 'photo',
     accent: 'cyan',
     summary:
@@ -352,7 +352,8 @@ export const PROJECTS: ProjectItem[] = [
     subtitle: 'Institute management & smart attendance MVP',
     category: 'SaaS & Dashboards',
     year: '2025',
-    artworkVariant: 'edu-os',
+    image: '/assets/aistudio/Screenshot_2026-12-26_164245_9d07b38c.png',
+    artworkVariant: 'photo',
     accent: 'violet',
     summary:
       'Institute management and smart attendance web app covering daily attendance tracking, student records, and basic admin workflows.',
@@ -412,7 +413,8 @@ export const PROJECTS: ProjectItem[] = [
     subtitle: 'Dark Kanban project board with real-time sync',
     category: 'SaaS & Dashboards',
     year: '2025',
-    artworkVariant: 'orbitboard',
+    image: '/assets/aistudio/Screenshot_2026-12-26_165019_8df8e40f.png',
+    artworkVariant: 'photo',
     accent: 'violet',
     summary:
       'Dark-themed Kanban project management board with depth-layered columns and Firebase real-time sync.',
@@ -472,7 +474,8 @@ export const PROJECTS: ProjectItem[] = [
     subtitle: 'Bilingual voice-to-cart grocery app with receipt print view',
     category: 'E-Commerce',
     year: '2025',
-    artworkVariant: 'fine-store',
+    image: '/assets/aistudio/Screenshot_2026-12-26_170107_3aa4d2ca.png',
+    artworkVariant: 'photo',
     accent: 'cyan',
     summary:
       'Bilingual grocery ordering web app supporting voice-to-cart item entry and print-ready thermal receipt formatting.',
@@ -498,7 +501,8 @@ export const PROJECTS: ProjectItem[] = [
     subtitle: 'Live citizen services & information access portal MVP',
     category: 'SaaS & Dashboards',
     year: '2025',
-    artworkVariant: 'consulate-dubai',
+    image: '/assets/aistudio/Screenshot_2026-12-26_165703_0e75237b.png',
+    artworkVariant: 'photo',
     accent: 'violet',
     summary:
       'Live web portal MVP organizing consular services, document checklists, and visitor guidance into a readable interface.',

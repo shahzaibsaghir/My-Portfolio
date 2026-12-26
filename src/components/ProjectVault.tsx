@@ -111,25 +111,27 @@ function TiltProjectCard({ project, isWideBento, onSelect }: TiltCardProps) {
             }}
           />
 
-          {/* Visual Frame */}
+          {/* Visual Frame with subtle rounded inset and crisp 1px inner border */}
           <div
-            className={`relative overflow-hidden bg-[#09090b] shrink-0 ${
+            className={`relative shrink-0 bg-[var(--surface-muted)]/35 p-2.5 ${
               isWideBento
-                ? 'aspect-[4/3] md:aspect-auto md:w-[54%] border-b md:border-b-0 md:border-r border-[var(--hairline)]'
-                : 'aspect-[4/3] w-full border-b border-[var(--hairline)]'
+                ? 'md:w-[54%] border-b md:border-b-0 md:border-r border-[var(--hairline)] flex items-center'
+                : 'w-full border-b border-[var(--hairline)]'
             }`}
           >
-            <ProjectArtwork project={project} />
+            <div className="relative aspect-[16/10] w-full overflow-hidden rounded-xl">
+              <ProjectArtwork project={project} mode="card" />
 
-            {/* Quick-peek hover overlay */}
-            <div className="pointer-events-none absolute inset-0 flex items-end justify-between bg-gradient-to-t from-black/80 via-black/25 to-transparent p-4 opacity-0 transition-opacity duration-200 group-hover:opacity-100">
-              <span className="font-mono text-[11px] text-zinc-200">
-                {project.category} · {project.year}
-              </span>
-              <span className="inline-flex items-center gap-1.5 rounded-lg border border-white/25 bg-white/10 px-2.5 py-1 text-xs font-medium text-white backdrop-blur-md">
-                <span>Open System</span>
-                <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-              </span>
+              {/* Quick-peek hover overlay */}
+              <div className="pointer-events-none absolute inset-0 flex items-end justify-between rounded-xl bg-gradient-to-t from-black/80 via-black/20 to-transparent p-3.5 opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+                <span className="font-mono text-[11px] text-zinc-200">
+                  {project.category} · {project.year}
+                </span>
+                <span className="inline-flex items-center gap-1.5 rounded-lg border border-white/25 bg-white/10 px-2.5 py-1 text-xs font-medium text-white backdrop-blur-md">
+                  <span>Open System</span>
+                  <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                </span>
+              </div>
             </div>
           </div>
 
